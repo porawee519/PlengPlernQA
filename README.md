@@ -1,15 +1,28 @@
 # PlengPlernQA
 
-หนังสือ HTML ชุด "เด็กน้อยสำรวจโลก" เปิด `index.html` เพื่อเลือกเล่ม
+หนังสือและเกม HTML ของเพลงกับเพลิน เปิด `index.html` เพื่อเลือกเล่ม
+
+## `qa/` ถามตอบ ชุด "เด็กน้อยสำรวจโลก"
 
 | เล่ม | ฉบับในบ้าน | ฉบับทั่วไป |
 |---|---|---|
-| ทำไมหน้าหนูเป็นแบบนี้นะ | `why-we-look-different/index.html` | ไม่ได้แยกฉบับ |
-| ข้างในแอร์มีอะไรนะ | `whats-inside-aircon/index.html` | `whats-inside-aircon/general.html` |
-| ลึกที่สุดมีอะไรนะ | `deepest-place/index.html` | `deepest-place/general.html` |
+| ทำไมหน้าหนูเป็นแบบนี้นะ | `qa/why-we-look-different/index.html` | ไม่ได้แยกฉบับ |
+| ข้างในแอร์มีอะไรนะ | `qa/whats-inside-aircon/index.html` | `qa/whats-inside-aircon/general.html` |
+| ลึกที่สุดมีอะไรนะ | `qa/deepest-place/index.html` | `qa/deepest-place/general.html` |
+
+## `math/` คณิตศาสตร์
+
+| เล่ม | เนื้อหา | ไฟล์ |
+|---|---|---|
+| 1 ซ่อนอยู่กี่ตัวนะ | แยกและประกอบจำนวน 5 ถึง 10 | `math/hide-and-seek/index.html` |
+| 2 เต็มแผงพอดี | คู่ที่รวมเป็น 10 และจำนวนคู่แฝด | `math/full-tray/index.html` |
+
+ลำดับและแนวกิจกรรมอ้างอิง Van de Walle, Karp & Bay-Williams (2020), *Elementary and Middle School Mathematics*, 10th ed., Global Edition
+
+## ใช้ร่วมกัน
 
 - `characters/` ตัวละครในเรื่อง
 - `logo/vivid/` โลโก้
 
-**ใช้ดูกันในบ้าน:** ฉบับในบ้านมีชื่อเด็กและตัวละครที่วาดจากเด็กจริง
+**ใช้ดูกันในบ้าน:** ฉบับในบ้านและเกมคณิตศาสตร์มีชื่อเด็กและตัวละครที่วาดจากเด็กจริง
 ควรให้ repository นี้เป็น Private และไม่เปิด GitHub Pages
