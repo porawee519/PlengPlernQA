@@ -10,6 +10,7 @@
 | ข้างในแอร์มีอะไรนะ | `qa/whats-inside-aircon/index.html` | `qa/whats-inside-aircon/general.html` |
 | ลึกที่สุดมีอะไรนะ | `qa/deepest-place/index.html` | `qa/deepest-place/general.html` |
 | ข้างในกำแพงบ้านมีอะไรนะ | `qa/inside-wall/index.html` | ไม่ได้แยกฉบับ |
+| ถ้าเราไปอยู่ในไฟ จะเป็นอย่างไรนะ | `qa/inside-fire/index.html` | ไม่ได้แยกฉบับ |
 
 ## `math/` คณิตศาสตร์
 
