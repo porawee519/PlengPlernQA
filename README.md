@@ -9,6 +9,7 @@
 | ทำไมหน้าหนูเป็นแบบนี้นะ | `qa/why-we-look-different/index.html` | ไม่ได้แยกฉบับ |
 | ข้างในแอร์มีอะไรนะ | `qa/whats-inside-aircon/index.html` | `qa/whats-inside-aircon/general.html` |
 | ลึกที่สุดมีอะไรนะ | `qa/deepest-place/index.html` | `qa/deepest-place/general.html` |
+| ข้างในกำแพงบ้านมีอะไรนะ | `qa/inside-wall/index.html` | ไม่ได้แยกฉบับ |
 
 ## `math/` คณิตศาสตร์
 
