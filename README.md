@@ -24,6 +24,12 @@
 
 ลำดับและแนวกิจกรรมอ้างอิง Van de Walle, Karp & Bay-Williams (2020), *Elementary and Middle School Mathematics*, 10th ed., Global Edition
 
+## `tales/` นิทาน
+
+| เล่ม | เนื้อหา | ไฟล์ |
+|---|---|---|
+| ผมชื่อประหลาท | ตำนานหิรัณยกศิปุกับนรสิงห์ | `tales/prahlada/index.html` |
+
 ## ใช้ร่วมกัน
 
 - `characters/` ตัวละครในเรื่อง ภาพดินปั้นอยู่ใน `characters/clay/` (ตัวละ 3 สีหน้า)

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>หนังสือของเพลงกับเพลิน</title>
-<meta name="description" content="หนังสือภาพและเกมคณิตศาสตร์สำหรับเด็ก มีเสียงอ่านทุกเล่ม">
+<meta name="description" content="หนังสือภาพ นิทาน และเกมคณิตศาสตร์สำหรับเด็ก มีเสียงอ่านทุกเล่ม">
 <link rel="icon" href="logo/vivid/svg/porawee-icon.svg">
 <link rel="preload" as="image" href="img/hero.webp">
 <style>
@@ -71,6 +71,7 @@ p,li{text-wrap:pretty}.nb{white-space:nowrap}
 .card h3 a:focus-visible{outline:0}.card h3 a:focus-visible::after{outline:3px solid #f5a800;outline-offset:2px}
 .card p{margin:0;line-height:1.6}
 .card .alt{margin-top:4px;font-size:16px}.alt a{position:relative;z-index:1;display:inline-block;padding:8px 0}
+.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 28px;align-items:center}
 /* ตารางคำถาม */
 .ask{width:100%;border-collapse:collapse}
 .ask th{text-align:left;font:700 17px/1.4 var(--head);color:var(--purple);padding:18px 8px 6px;border-bottom:2px solid var(--purple)}
@@ -88,16 +89,16 @@ p,li{text-wrap:pretty}.nb{white-space:nowrap}
 .foot .in{display:flex;justify-content:space-between;gap:8px 40px;flex-wrap:wrap;padding-block:26px}.foot p{margin:0}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.cards{gap:28px 18px}.card h3{font-size:20px}.side ol{grid-template-columns:repeat(3,minmax(0,1fr))}.side li a{flex-direction:column;align-items:stretch;gap:0;height:100%}.side li img{width:100%}.side li span{padding:10px 12px}.btn{margin-top:4px}.peek img:nth-child(-n+2){display:none}}
 @media(max-width:600px){.in,.sheet{padding-inline:16px}.sheet{padding-bottom:40px}.hero{margin:0 -16px}.top .in{justify-content:flex-start;gap:4px 18px}.top span:last-child{display:none}.brandbar .in{display:block}.peek{display:none}.brand{gap:14px;padding-block:16px}.brand img{height:42px}.brand span{font-size:21px;padding-left:14px}.brand small{font-size:14px}.main a{padding:14px 10px;font-size:16px}.main a:first-child{margin-left:-10px}
-.stage div{padding:22px 16px 0}.side{padding:24px 16px}.side ol{grid-template-columns:minmax(0,1fr)}.side li a{flex-direction:row;align-items:center}.side li img{width:104px}.cards{grid-template-columns:minmax(0,1fr)}.card h3{font-size:23px}.pals{grid-template-columns:repeat(3,minmax(0,1fr))}.ask td{display:block;border:0}.ask td:last-child{width:auto;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:16px}.ask a{padding:10px 0 2px}}
+.stage div{padding:22px 16px 0}.side{padding:24px 16px}.side ol{grid-template-columns:minmax(0,1fr)}.side li a{flex-direction:row;align-items:center}.side li img{width:104px}.cards,.wide{grid-template-columns:minmax(0,1fr)}.card h3{font-size:23px}.pals{grid-template-columns:repeat(3,minmax(0,1fr))}.ask td{display:block;border:0}.ask td:last-child{width:auto;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:16px}.ask a{padding:10px 0 2px}}
 @media(prefers-reduced-motion:reduce){.pic img{transition:none}.card:hover .pic img{transform:none}.hop img{animation:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
-<div class="top"><div class="in"><span>หนังสือ 10 เล่ม</span><span>มีเสียงอ่านทุกเล่ม</span><span>เปิดได้ทั้งมือถือ แท็บเล็ต และคอมพิวเตอร์</span></div></div>
-<header class="brandbar"><div class="in"><a class="brand" href="index.html"><img src="logo/vivid/svg/porawee-horizontal.svg" alt="Porawee"><span>หนังสือของ<span style="all:unset;white-space:nowrap">เพลงกับเพลิน</span><small>หนังสือภาพและเกมคณิตศาสตร์</small></span></a>
+<div class="top"><div class="in"><span>หนังสือ 11 เล่ม</span><span>มีเสียงอ่านทุกเล่ม</span><span>เปิดได้ทั้งมือถือ แท็บเล็ต และคอมพิวเตอร์</span></div></div>
+<header class="brandbar"><div class="in"><a class="brand" href="index.html"><img src="logo/vivid/svg/porawee-horizontal.svg" alt="Porawee"><span>หนังสือของ<span style="all:unset;white-space:nowrap">เพลงกับเพลิน</span><small>หนังสือภาพ นิทาน และเกมคณิตศาสตร์</small></span></a>
 <div class="peek" aria-hidden="true"><img src="characters/clay/tawan-smile.webp" alt=""><img src="characters/clay/fatimah-smile.webp" alt=""><img src="characters/clay/panpan-smile.webp" alt=""><img src="characters/clay/emma-smile.webp" alt=""><img src="characters/clay/noah-smile.webp" alt=""></div></div></header>
-<nav class="main" aria-label="เมนูหลัก"><div class="in"><a href="index.html" aria-current="page">หน้าแรก</a><a href="#qa">ถามตอบ</a><a href="#math">คณิตศาสตร์</a><a href="#pals">เพื่อน ๆ</a></div></nav>
+<nav class="main" aria-label="เมนูหลัก"><div class="in"><a href="index.html" aria-current="page">หน้าแรก</a><a href="#qa">ถามตอบ</a><a href="#math">คณิตศาสตร์</a><a href="#tales">นิทาน</a><a href="#pals">เพื่อน ๆ</a></div></nav>
 <main class="sheet" id="main">
 <div class="hero">
 <section class="stage"><div><h1>วันนี้อยากรู้เรื่องอะไรดี</h1><p>เลือกหนังสือสักเล่ม แล้วฟัง อ่าน และเล่นไปด้วยกัน</p></div><img src="img/hero.webp" width="1600" height="899" alt="เพลงกับเพลินนั่งอ่านหนังสือในสวน มีแม่ไก่ ลูกเจี๊ยบ และกระต่ายดูอยู่ข้าง ๆ"></section>
@@ -119,7 +120,11 @@ p,li{text-wrap:pretty}.nb{white-space:nowrap}
 <li class="card"><div class="pic"><img src="img/tray.webp" width="1000" height="562" alt="" loading="lazy"><span class="num">2</span></div><h3><a href="math/full-tray/index.html">เต็มแผงพอดี</a></h3><p>คู่ที่รวมเป็น 10 และจำนวนคู่แฝด</p></li>
 <li class="card"><div class="pic"><img src="img/carrots.webp" width="1000" height="562" alt="" loading="lazy"><span class="num">3</span></div><h3><a href="math/carrots/index.html">เหลือกี่หัวนะ</a></h3><p>การลบจากจำนวน 5 ถึง 10</p></li>
 </ul>
-<div class="tabh"><h2>เลือกจากคำถาม</h2></div>
+<div class="tabh" id="tales"><h2>นิทาน</h2></div>
+<ul class="cards">
+<li class="card wide"><div class="pic"><img src="img/prahlada.webp" width="1000" height="562" alt="" loading="lazy"></div><div><h3><a href="tales/prahlada/index.html">ผมชื่อประหลาท</a></h3><p>ตำนานหิรัณยกศิปุกับนรสิงห์ ภาพสีน้ำ ประหลาทเล่าเอง แตะเสาให้แตก แล้วดูนรสิงห์หักล้างพรทีละข้อ</p></div></li>
+</ul>
+<div class="tabh c2"><h2>เลือกจากคำถาม</h2></div>
 <table class="ask">
 <tr><th colspan="2">ตัวเรา</th></tr>
 <tr><td><a href="qa/why-we-look-different/index.html">ทำไมสีผิวไม่เหมือนกัน</a></td><td>ทำไมหน้าหนูเป็นแบบนี้นะ</td></tr>
@@ -139,7 +144,7 @@ p,li{text-wrap:pretty}.nb{white-space:nowrap}
 <tr><td><a href="qa/deepest-place/index.html">ใครอยู่ก้นทะเล</a></td><td>ลึกที่สุดมีอะไรนะ</td></tr>
 <tr><td><a href="qa/deepest-place/index.html">ข้างในโลกร้อนขนาดนั้น ทำไมไม่ละลาย</a></td><td>ลึกที่สุดมีอะไรนะ</td></tr>
 </table>
-<div class="tabh c2" id="pals"><h2>เพื่อน ๆ ในหนังสือ</h2></div>
+<div class="tabh" id="pals"><h2>เพื่อน ๆ ในหนังสือ</h2></div>
 <p class="hint">แตะเพื่อนสักคน แล้วเพื่อนจะยิ้มกว้างให้</p>
 <div class="pals"></div>
 </main>
