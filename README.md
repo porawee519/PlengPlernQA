@@ -11,6 +11,7 @@
 | ลึกที่สุดมีอะไรนะ | `qa/deepest-place/index.html` | `qa/deepest-place/general.html` |
 | ข้างในกำแพงบ้านมีอะไรนะ | `qa/inside-wall/index.html` | ไม่ได้แยกฉบับ |
 | ถ้าเราไปอยู่ในไฟ จะเป็นอย่างไรนะ | `qa/inside-fire/index.html` | ไม่ได้แยกฉบับ |
+| ถ้าน้ำท่วม ทำอย่างไรนะ | `qa/flood/index.html` | ไม่ได้แยกฉบับ |
 
 ## `math/` คณิตศาสตร์
 
